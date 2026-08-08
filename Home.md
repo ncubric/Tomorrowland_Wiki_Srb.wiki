@@ -1,6 +1,6 @@
 # Tomorrowland Wiki
 
-Za sve koji su zainteresovani ili planiraju da posete Tomorrowland u Boom-u, Belgija. Naš cilj je da povežemo i ujedinimo istomišljenike iz Srbije! Podstičemo sve da dele slike, video snimke i diskutuju o planiranju putovanja. I ne zaboravite, Peace, Love, Unity, and Respect (Mir, Ljubav, Jedinstvo i Poštovanje).
+Za sve koji su zainteresovani ili planiraju da posete Tomorrowland u Boom-u, Belgija. Naš cilj je da povežemo i ujedinimo istomišljenike iz Srbije! 
 
 Dobrodošli na Tomorrowland Wiki!
 
