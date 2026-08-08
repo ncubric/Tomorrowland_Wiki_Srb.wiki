@@ -10,7 +10,7 @@ Ovde ćete pronaći sve informacije o Tomorrowland festivalu u Boom-u. Ova wiki 
 
 ## Tomorrowland Belgija
 
-1. [Vodič kroz Tomorrowland](Vodic-kroz-Tomorrowland)
+1. [Vodič kroz Tomorrowland](Vodič-kroz-Tomorrowland)
 2. [Istorijski datumi letnjeg festivala](Istorijski-datumi)
 3. [Cene](Cene)
 4. [Smeštaj](Smestaj)
