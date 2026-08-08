@@ -4,7 +4,7 @@ Ovde ćemo podeliti sve što smo naučili u poslednjih 20 godina kako bismo vam 
 
 NAPOMENA: Sve je zasnovano na iskustvima iz prethodnih godina i podložno je promenama. Ovo je takođe zasnovano na stvarnim pravilima. Nekim ljudima možda prođe svašta, ali NIKAD to ne očekujte. Zvanične informacije možete pronaći na [Tomorrowland sajtu](https://belgium.tomorrowland.com/en/welcome/), [Tomorrowland FAQ](https://faq.tomorrowland.com/hc/en-us/sections/360007365532-General) ili [DreamVille FAQ](https://faq.tomorrowland.com/hc/en-us/categories/360002419811-DreamVille).
 
-Ako imate pojedinačna pitanja, slobodno napravite objavu na Redditu ili posetite [zvanični TML Discord](https://tomorrow.land/discord) i otvorite tiket za podršku putem linka u gornjem levom uglu liste kanala.
+Ako imate pojedinačna pitanja, slobodno pitajte na WhatsApp-u ili posetite [zvanični TML Discord](https://tomorrow.land/discord) i otvorite tiket za podršku putem linka u gornjem levom uglu liste kanala.
 
 ---
 
